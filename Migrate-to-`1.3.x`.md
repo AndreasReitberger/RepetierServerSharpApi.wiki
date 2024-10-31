@@ -23,6 +23,7 @@ This objects have been replaced with the classes from the base client project.
 | string |IGcodeGroup |
 | RepetierJobListItem | IPrint3dJob |
 | RepetierPrinterConfigWebcam | IWebCamConfig |
+| RepetierPrinterHeaterComponent (for Extruder only | RepetierPrinterToolhead |
 
 
 | Enum                               | Core  |
@@ -33,6 +34,7 @@ This objects have been replaced with the classes from the base client project.
 | Functions | Core  |
 | ----------------------------------- |:-----:|
 | HomeAxesAsync() | HomeAsync() |
+| SendGcodeCommandAsync() | | 
 
 | Events| Core  |
 | ----------------------------------- |:-----:|
