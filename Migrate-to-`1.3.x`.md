@@ -14,7 +14,6 @@ This objects have been replaced with the classes from the base client project.
 | RepetierEventArgs | Print3dBaseEventArgs |
 | RepetierRestEventArgs | RestEventArgs |
 | RepetierEventListeningChangedEventArgs | ListeningChangedEventArgs |
-| RepetierActivePrintInfoChangedEventArgs | |
 | SuperSocket.ClientEngine.ErrorEventArgs | ErrorEventArgs (System.IO) |
 | RepetierActivePrinterChangedEventArgs | ActivePrinterChangedEventArgs |
 | RepetierActivePrintInfoChangedEventArgs | RepetierActivePrintInfosChangedEventArgs |
