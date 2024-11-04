@@ -38,4 +38,6 @@ This objects have been replaced with the classes from the base client project.
 | Events| Core  |
 | ----------------------------------- |:-----:|
 | PrintInfoChanged | PrintInfosChanged |
+| OnJobsChangedEvent | OnJobsChanged |
+| OnJobFinished | OnJobFinished |
 
